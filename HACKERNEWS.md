@@ -1,4 +1,4 @@
-# 🚀 Hacker News 精选 | 2026年11月28日
+# 🚀 Hacker News 精选 | 2026年11月29日
 
 > 自动抓取 Hacker News Top 故事，批量翻译标题生成中文精选
 
@@ -6,25 +6,25 @@
 
 ## 🔥 热门 Top 5
 
-### 1. [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
-- **原文**: Google's DeepCrossAttention achieves comparable model quality up to 3x faster
-- **来源**: research.google | 👍 249 | 💬 84
+### 1. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+- **原文**: Attention Kmart shoppers – music played over the store PA
+- **来源**: attentionshoppers.net | 👍 47 | 💬 11
 
-### 2. [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-- **原文**: Unkernel: Real Linux kernel, compiled to WebAssembly
-- **来源**: unkernel.dev | 👍 54 | 💬 4
+### 2. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+- **原文**: PocketBase has moved off GitHub
+- **来源**: github.com | 👍 246 | 💬 100
 
-### 3. [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
-- **原文**: The Balatro Timeline
-- **来源**: localthunk.com | 👍 191 | 💬 42
+### 3. [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+- **原文**: Audible removes download option for purchased audiobooks
+- **来源**: consumerrights.wiki | 👍 1207 | 💬 458
 
-### 4. [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)
-- **原文**: GPT 6.2 Astra Solves a Historical Mystery
-- **来源**: generativehistory.substack.com | 👍 379 | 💬 244
+### 4. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
+- **原文**: Show HN: I made a tiny live replica of SFO
+- **来源**: tinysfo.com | 👍 353 | 💬 113
 
-### 5. [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)
-- **原文**: Credit card skimming scripts using WebRTC found on popular shopping sites
-- **来源**: infohawk.com | 👍 479 | 💬 244
+### 5. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
+- **原文**: The importance of understanding what the fuck is going on
+- **来源**: blog.jsbarretto.com | 👍 201 | 💬 125
 
 ---
 
@@ -32,25 +32,26 @@
 
 ### AI
 
-- [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) (249👍)
-- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) (379👍)
-- [Build your own amp modeler: $78 DIY pedal kit from TONE3000](https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit) (66👍)
+- [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) (24👍)
+- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) (327👍)
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) (942👍)
 
 ### 技术
 
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev) (54👍)
+- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) (201👍)
+- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html) (44👍)
 
 ### 其他
 
-- [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh) (191👍)
-- [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) (479👍)
-- [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64) (258👍)
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) (47👍)
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) (246👍)
+- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) (1207👍)
 
 ---
 
 ## 📊 统计
 
-- **抓取时间**: 2026-11-28 13:18:37
+- **抓取时间**: 2026-11-29 12:19:59
 - **故事总数**: 15
 - **已翻译标题**: 0/15
 - **数据来源**: [Hacker News](https://news.ycombinator.com)
