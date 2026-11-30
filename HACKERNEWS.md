@@ -1,4 +1,4 @@
-# 🚀 Hacker News 精选 | 2026年11月29日
+# 🚀 Hacker News 精选 | 2026年11月30日
 
 > 自动抓取 Hacker News Top 故事，批量翻译标题生成中文精选
 
@@ -6,25 +6,25 @@
 
 ## 🔥 热门 Top 5
 
-### 1. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
-- **原文**: Attention Kmart shoppers – music played over the store PA
-- **来源**: attentionshoppers.net | 👍 47 | 💬 11
+### 1. [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+- **原文**: Sudoku's Hidden Rule
+- **来源**: cyrusjavan.com | 👍 29 | 💬 6
 
-### 2. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
-- **原文**: PocketBase has moved off GitHub
-- **来源**: github.com | 👍 246 | 💬 100
+### 2. [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+- **原文**: Claude and I found a dwarf planet candidate
+- **来源**: joshuawolk.com | 👍 226 | 💬 101
 
-### 3. [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
-- **原文**: Audible removes download option for purchased audiobooks
-- **来源**: consumerrights.wiki | 👍 1207 | 💬 458
+### 3. [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum)
+- **原文**: Post-Quantum Encryption Adoption
+- **来源**: radar.cloudflare.com | 👍 162 | 💬 66
 
-### 4. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
-- **原文**: Show HN: I made a tiny live replica of SFO
-- **来源**: tinysfo.com | 👍 353 | 💬 113
+### 4. [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
+- **原文**: Anthropic has made a major breakthrough in theoretical cryptanalysis
+- **来源**: twitter.com | 👍 324 | 💬 283
 
-### 5. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
-- **原文**: The importance of understanding what the fuck is going on
-- **来源**: blog.jsbarretto.com | 👍 201 | 💬 125
+### 5. [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+- **原文**: If you want failover to work well, use it often
+- **来源**: bencane.com | 👍 339 | 💬 85
 
 ---
 
@@ -32,26 +32,27 @@
 
 ### AI
 
-- [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) (24👍)
-- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) (327👍)
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) (942👍)
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) (226👍)
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) (339👍)
+- [Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896) (59👍)
 
 ### 技术
 
-- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) (201👍)
-- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html) (44👍)
+- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) (79👍)
+- [Banned from Google?](https://bannedfromgoogle.com/) (385👍)
+- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) (210👍)
 
 ### 其他
 
-- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) (47👍)
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) (246👍)
-- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) (1207👍)
+- [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) (29👍)
+- [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum) (162👍)
+- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) (324👍)
 
 ---
 
 ## 📊 统计
 
-- **抓取时间**: 2026-11-29 12:19:59
+- **抓取时间**: 2026-11-30 12:52:28
 - **故事总数**: 15
 - **已翻译标题**: 0/15
 - **数据来源**: [Hacker News](https://news.ycombinator.com)
