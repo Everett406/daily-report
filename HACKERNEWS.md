@@ -1,4 +1,4 @@
-# 🚀 Hacker News 精选 | 2026年11月30日
+# 🚀 Hacker News 精选 | 2026年12月01日
 
 > 自动抓取 Hacker News Top 故事，批量翻译标题生成中文精选
 
@@ -6,25 +6,25 @@
 
 ## 🔥 热门 Top 5
 
-### 1. [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-- **原文**: Sudoku's Hidden Rule
-- **来源**: cyrusjavan.com | 👍 29 | 💬 6
+### 1. [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/)
+- **原文**: Bob's Company
+- **来源**: lucumr.pocoo.org | 👍 211 | 💬 118
 
-### 2. [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-- **原文**: Claude and I found a dwarf planet candidate
-- **来源**: joshuawolk.com | 👍 226 | 💬 101
+### 2. [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)
+- **原文**: Show HN: A GUI for polishing the text your coding agent writes
+- **来源**: draftmux.raine.dev | 👍 23 | 💬 8
 
-### 3. [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum)
-- **原文**: Post-Quantum Encryption Adoption
-- **来源**: radar.cloudflare.com | 👍 162 | 💬 66
+### 3. [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html)
+- **原文**: Squashfs: Fix a lot of AI issues and AI style issues
+- **来源**: lkml.iu.edu | 👍 18 | 💬 4
 
-### 4. [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
-- **原文**: Anthropic has made a major breakthrough in theoretical cryptanalysis
-- **来源**: twitter.com | 👍 324 | 💬 283
+### 4. [Baggins End](https://www.bagginsend.net/)
+- **原文**: Baggins End
+- **来源**: bagginsend.net | 👍 14 | 💬 5
 
-### 5. [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
-- **原文**: If you want failover to work well, use it often
-- **来源**: bencane.com | 👍 339 | 💬 85
+### 5. [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)
+- **原文**: Initial Assessment of Anthropic's Findings on Lattice Cryptography
+- **来源**: cirg.org | 👍 706 | 💬 352
 
 ---
 
@@ -32,27 +32,31 @@
 
 ### AI
 
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) (226👍)
-- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) (339👍)
-- [Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896) (59👍)
+- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) (18👍)
+- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/) (204👍)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) (503👍)
 
 ### 技术
 
-- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) (79👍)
-- [Banned from Google?](https://bannedfromgoogle.com/) (385👍)
-- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) (210👍)
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) (264👍)
+- [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/) (33👍)
+- [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) (282👍)
+
+### 创业
+
+- [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/) (211👍)
 
 ### 其他
 
-- [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) (29👍)
-- [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum) (162👍)
-- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) (324👍)
+- [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/) (23👍)
+- [Baggins End](https://www.bagginsend.net/) (14👍)
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) (706👍)
 
 ---
 
 ## 📊 统计
 
-- **抓取时间**: 2026-11-30 12:52:28
+- **抓取时间**: 2026-12-01 20:45:18
 - **故事总数**: 15
 - **已翻译标题**: 0/15
 - **数据来源**: [Hacker News](https://news.ycombinator.com)
