@@ -2,8 +2,8 @@
   "name": "",
   "level": 6,
   "exp": 370,
-  "hunger": 80,
-  "happiness": 100,
+  "hunger": 60,
+  "happiness": 90,
   "health": 100,
   "created_at": "2026-05-24T14:24:44.217699",
   "last_fed": "2026-12-01T18:32:50.076938+08:00",
@@ -11,5 +11,5 @@
   "evolution_stage": "baby",
   "personality": "温顺",
   "favorite_food": "Bug",
-  "mood": "悠闲"
+  "mood": "兴奋"
 }
