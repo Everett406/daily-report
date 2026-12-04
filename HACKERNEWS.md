@@ -6,25 +6,25 @@
 
 ## 🔥 热门 Top 5
 
-### 1. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
-- **原文**: Prelude 9B open European model
-- **来源**: openeurollm.eu | 👍 650 | 💬 161
+### 1. [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
+- **原文**: How I almost found the eMudhra d=4 Private Key
+- **来源**: blog.hboeck.de | 👍 111 | 💬 24
 
-### 2. [Redmond WA Police secretly implemented AI mass surveillance](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/)
-- **原文**: Redmond WA Police secretly implemented AI mass surveillance
-- **来源**: eastsidewatch.com | 👍 136 | 💬 98
+### 2. [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
+- **原文**: An OS with no threads: The Actor Model
+- **来源**: timdbg.com | 👍 64 | 💬 13
 
-### 3. [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
-- **原文**: NixOS 26.11
-- **来源**: nixos.org | 👍 253 | 💬 99
+### 3. [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- **原文**: Keeping HTTPS Connections Safe in Chrome
+- **来源**: blog.google | 👍 290 | 💬 157
 
-### 4. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
-- **原文**: Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
-- **来源**: axel-labs.com | 👍 73 | 💬 17
+### 4. [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/)
+- **原文**: Avoiding embarrassment is getting expensive
+- **来源**: tornikeo.com | 👍 115 | 💬 62
 
-### 5. [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
-- **原文**: How Far Behind Are Open-Weight Models?
-- **来源**: sebastianraschka.com | 👍 431 | 💬 349
+### 5. [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)
+- **原文**: I quit big tech to build with AI
+- **来源**: drawsolve.com | 👍 638 | 💬 309
 
 ---
 
@@ -32,21 +32,25 @@
 
 ### AI
 
-- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) (650👍)
-- [Redmond WA Police secretly implemented AI mass surveillance](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/) (136👍)
-- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) (431👍)
+- [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) (64👍)
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) (638👍)
+- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) (199👍)
+
+### 技术
+
+- [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/) (115👍)
 
 ### 其他
 
-- [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/) (253👍)
-- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) (73👍)
-- [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/) (35👍)
+- [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) (111👍)
+- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) (290👍)
+- [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) (115👍)
 
 ---
 
 ## 📊 统计
 
-- **抓取时间**: 2026-12-04 06:37:36
+- **抓取时间**: 2026-12-04 19:53:06
 - **故事总数**: 15
 - **已翻译标题**: 0/15
 - **数据来源**: [Hacker News](https://news.ycombinator.com)
