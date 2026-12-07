@@ -1,4 +1,4 @@
-# 🚀 Hacker News 精选 | 2026年12月06日
+# 🚀 Hacker News 精选 | 2026年12月07日
 
 > 自动抓取 Hacker News Top 故事，批量翻译标题生成中文精选
 
@@ -6,25 +6,25 @@
 
 ## 🔥 热门 Top 5
 
-### 1. [Owls in Towels](https://owlsintowels.org/)
-- **原文**: Owls in Towels
-- **来源**: owlsintowels.org | 👍 341 | 💬 36
+### 1. [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/)
+- **原文**: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+- **来源**: chetaslua.github.io | 👍 91 | 💬 22
 
-### 2. [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-- **原文**: Joint statement from Anthropic and OpenAI on recent advances in cryptography
-- **来源**: anthropic.com | 👍 987 | 💬 697
+### 2. [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
+- **原文**: Anonymous Lean proof of resolution of singularities
+- **来源**: math.ias.edu | 👍 209 | 💬 100
 
-### 3. [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
-- **原文**: The bitter lesson for agent memory
-- **来源**: hatchery.build | 👍 180 | 💬 60
+### 3. [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
+- **原文**: I spent $715 trying to claim the Pangram bounty using the LessWrong corpus
+- **来源**: lesswrong.com | 👍 63 | 💬 17
 
-### 4. [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)
-- **原文**: Open Music Theory
-- **来源**: viva.pressbooks.pub | 👍 62 | 💬 10
+### 4. [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)
+- **原文**: Sovereign Agents: The Pathway to Irreversible Loss of Control
+- **来源**: cnas.org | 👍 49 | 💬 29
 
-### 5. [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
-- **原文**: MAI Transcribe 2.5: The new frontier of speech recognition
-- **来源**: microsoft.ai | 👍 15 | 💬 1
+### 5. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+- **原文**: Making open-source models reliable research assistants for mathematicians
+- **来源**: hy.tencent.ai | 👍 831 | 💬 302
 
 ---
 
@@ -32,26 +32,29 @@
 
 ### AI
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (987👍)
-- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) (15👍)
-- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) (32👍)
+- [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) (63👍)
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) (831👍)
+- [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (232👍)
 
-### 技术
+### 硬件
 
-- [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux) (84👍)
-- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) (356👍)
+- [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) (37👍)
+
+### 创业
+
+- [Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246) (43👍)
 
 ### 其他
 
-- [Owls in Towels](https://owlsintowels.org/) (341👍)
-- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) (180👍)
-- [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/) (62👍)
+- [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) (91👍)
+- [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) (209👍)
+- [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents) (49👍)
 
 ---
 
 ## 📊 统计
 
-- **抓取时间**: 2026-12-06 12:39:23
+- **抓取时间**: 2026-12-07 12:57:01
 - **故事总数**: 15
 - **已翻译标题**: 0/15
 - **数据来源**: [Hacker News](https://news.ycombinator.com)
