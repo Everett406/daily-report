@@ -1,4 +1,4 @@
-# 🚀 Hacker News 精选 | 2026年12月07日
+# 🚀 Hacker News 精选 | 2026年12月08日
 
 > 自动抓取 Hacker News Top 故事，批量翻译标题生成中文精选
 
@@ -6,25 +6,25 @@
 
 ## 🔥 热门 Top 5
 
-### 1. [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/)
-- **原文**: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
-- **来源**: chetaslua.github.io | 👍 91 | 💬 22
+### 1. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- **原文**: Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+- **来源**: openwall.com | 👍 597 | 💬 139
 
-### 2. [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
-- **原文**: Anonymous Lean proof of resolution of singularities
-- **来源**: math.ias.edu | 👍 209 | 💬 100
+### 2. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- **原文**: Thank You HN: Six Years of Mathematics
+- **来源**: news.ycombinator.com | 👍 957 | 💬 109
 
-### 3. [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
-- **原文**: I spent $715 trying to claim the Pangram bounty using the LessWrong corpus
-- **来源**: lesswrong.com | 👍 63 | 💬 17
+### 3. [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+- **原文**: Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'
+- **来源**: techcrunch.com | 👍 242 | 💬 122
 
-### 4. [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)
-- **原文**: Sovereign Agents: The Pathway to Irreversible Loss of Control
-- **来源**: cnas.org | 👍 49 | 💬 29
+### 4. [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
+- **原文**: Finding a zero-day RCE in Zoom's custom video codec
+- **来源**: mrbruh.com | 👍 188 | 💬 27
 
-### 5. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
-- **原文**: Making open-source models reliable research assistants for mathematicians
-- **来源**: hy.tencent.ai | 👍 831 | 💬 302
+### 5. [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973)
+- **原文**: Ask HN: Is learning a waste of time?
+- **来源**: news.ycombinator.com | 👍 653 | 💬 561
 
 ---
 
@@ -32,29 +32,27 @@
 
 ### AI
 
-- [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) (63👍)
-- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) (831👍)
-- [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (232👍)
+- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/) (108👍)
+- [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) (330👍)
+- [Zeit AI (YC S24) is hiring a product engineer (London)](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593) (1👍)
 
-### 硬件
+### 技术
 
-- [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) (37👍)
-
-### 创业
-
-- [Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246) (43👍)
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) (597👍)
+- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) (188👍)
+- [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) (264👍)
 
 ### 其他
 
-- [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) (91👍)
-- [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) (209👍)
-- [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents) (49👍)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) (957👍)
+- [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) (242👍)
+- [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) (653👍)
 
 ---
 
 ## 📊 统计
 
-- **抓取时间**: 2026-12-07 12:57:01
+- **抓取时间**: 2026-12-08 16:52:43
 - **故事总数**: 15
 - **已翻译标题**: 0/15
 - **数据来源**: [Hacker News](https://news.ycombinator.com)
