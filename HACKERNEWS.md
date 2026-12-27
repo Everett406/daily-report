@@ -1,4 +1,4 @@
-# 🚀 Hacker News 精选 | 2026年12月26日
+# 🚀 Hacker News 精选 | 2026年12月27日
 
 > 自动抓取 Hacker News Top 故事，批量翻译标题生成中文精选
 
@@ -6,25 +6,25 @@
 
 ## 🔥 热门 Top 5
 
-### 1. [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
-- **原文**: Freenet 1.0
-- **来源**: freenet.org | 👍 819 | 💬 276
+### 1. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+- **原文**: Frontier AI arrives in laptop-sized open models approximately 11 months later
+- **来源**: epoch.ai | 👍 822 | 💬 349
 
-### 2. [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
-- **原文**: Ask HN: What fiction books have you been reading in 2026?
-- **来源**: news.ycombinator.com | 👍 217 | 💬 400
+### 2. [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+- **原文**: Is buffer overflow detection already clean in Qwen3-32B?
+- **来源**: lesswrong.com | 👍 129 | 💬 28
 
-### 3. [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
-- **原文**: Evil Attractor States in LLMs
-- **来源**: lesswrong.com | 👍 115 | 💬 59
+### 3. [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)
+- **原文**: UK Pirate Radio – Archive of British pirate radio stations
+- **来源**: ukpirateradio.co.uk | 👍 137 | 💬 41
 
-### 4. [Inference Cooperative](https://docs.inference.coop/)
-- **原文**: Inference Cooperative
-- **来源**: docs.inference.coop | 👍 307 | 💬 111
+### 4. [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+- **原文**: Tell HN: Everyone is building something and no one is using anything
+- **来源**: news.ycombinator.com | 👍 1389 | 💬 1003
 
-### 5. [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
-- **原文**: Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows
-- **来源**: github.com | 👍 136 | 💬 69
+### 5. [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
+- **原文**: Pill designed to remove radioactive metals well tolerated in first human trial
+- **来源**: michiganmedicine.org | 👍 270 | 💬 63
 
 ---
 
@@ -32,26 +32,25 @@
 
 ### AI
 
-- [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) (115👍)
-- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox) (136👍)
-- [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/) (133👍)
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) (822👍)
+- [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/) (185👍)
+- [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) (153👍)
 
-### 硬件
+### 技术
 
-- [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/) (14👍)
-- [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/) (6👍)
+- [Rethinking the Linux desktop as a terminal multiplexer](https://ratspace.io/) (35👍)
 
 ### 其他
 
-- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) (819👍)
-- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) (217👍)
-- [Inference Cooperative](https://docs.inference.coop/) (307👍)
+- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) (129👍)
+- [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) (137👍)
+- [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) (1389👍)
 
 ---
 
 ## 📊 统计
 
-- **抓取时间**: 2026-12-26 11:40:01
+- **抓取时间**: 2026-12-27 11:11:23
 - **故事总数**: 15
 - **已翻译标题**: 0/15
 - **数据来源**: [Hacker News](https://news.ycombinator.com)
