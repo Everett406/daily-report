@@ -1,15 +1,15 @@
 {
   "name": "",
   "level": 7,
-  "exp": 310,
-  "hunger": 70,
+  "exp": 330,
+  "hunger": 60,
   "happiness": 100,
   "health": 100,
   "created_at": "2026-05-24T14:24:44.217699",
-  "last_fed": "2026-12-28T09:59:07.874417+08:00",
-  "total_commits": 241,
+  "last_fed": "2026-12-29T12:09:48.764506+08:00",
+  "total_commits": 243,
   "evolution_stage": "baby",
   "personality": "温顺",
   "favorite_food": "Bug",
-  "mood": "开心"
+  "mood": "兴奋"
 }
