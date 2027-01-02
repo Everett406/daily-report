@@ -1,4 +1,4 @@
-# 🚀 Hacker News 精选 | 2027年01月01日
+# 🚀 Hacker News 精选 | 2027年01月02日
 
 > 自动抓取 Hacker News Top 故事，批量翻译标题生成中文精选
 
@@ -6,25 +6,25 @@
 
 ## 🔥 热门 Top 5
 
-### 1. [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
-- **原文**: River-1-Base: 2.66T-parameter open-weight model
-- **来源**: river.ai | 👍 681 | 💬 171
+### 1. [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+- **原文**: Stewart Brand has died
+- **来源**: nytimes.com | 👍 57 | 💬 9
 
-### 2. [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-- **原文**: Claude Sift Beacon Evidence
-- **来源**: github.com | 👍 739 | 💬 582
+### 2. [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
+- **原文**: Ask HN: What tools are you using to avoid AI lock in?
+- **来源**: news.ycombinator.com | 👍 376 | 💬 332
 
-### 3. [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
-- **原文**: The $25B Eigenvector (2006) [pdf]
-- **来源**: rose-hulman.edu | 👍 68 | 💬 27
+### 3. [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+- **原文**: 2026 in LLMs: The year of tools in a loop
+- **来源**: simonwillison.net | 👍 80 | 💬 26
 
-### 4. [Open Problems in History](https://historyproblems.com/about)
-- **原文**: Open Problems in History
-- **来源**: historyproblems.com | 👍 113 | 💬 37
+### 4. [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
+- **原文**: TRELLIS.3
+- **来源**: microsoft.github.io | 👍 720 | 💬 240
 
-### 5. [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)
-- **原文**: Tell HN: Opus 5.5 is aggressively checking licenses
-- **来源**: news.ycombinator.com | 👍 381 | 💬 288
+### 5. [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/)
+- **原文**: Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
+- **来源**: ooopsie.dev | 👍 189 | 💬 99
 
 ---
 
@@ -32,21 +32,26 @@
 
 ### AI
 
-- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) (681👍)
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (739👍)
-- [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf) (34👍)
+- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) (376👍)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (80👍)
+- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) (918👍)
+
+### 技术
+
+- [Vim flaw allows Linux, macOS command execution when opening files](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh) (151👍)
+- [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) (510👍)
 
 ### 其他
 
-- [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf) (68👍)
-- [Open Problems in History](https://historyproblems.com/about) (113👍)
-- [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) (381👍)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) (57👍)
+- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) (720👍)
+- [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/) (189👍)
 
 ---
 
 ## 📊 统计
 
-- **抓取时间**: 2027-01-01 12:25:19
+- **抓取时间**: 2027-01-02 11:54:51
 - **故事总数**: 15
 - **已翻译标题**: 0/15
 - **数据来源**: [Hacker News](https://news.ycombinator.com)
